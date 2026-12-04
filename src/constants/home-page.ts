@@ -11,7 +11,7 @@ export const homePageAboutUs: TwoColumnLayoutProps = {
     },
   ],
   description:
-    'Started in the year 2022 with an aim to provide High Quality services in Information Technology & Consulting Domains.',
+    'Started in the year 2023 with an aim to provide High Quality services in Information Technology & Consulting Domains.',
   buttonText: 'More',
   className: 'bg-[url("/images/bg/about-bg.png")] bg-cover bg-center md:py-32',
 }

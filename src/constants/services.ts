@@ -90,6 +90,30 @@ export const services = [
     image: '/images/icons/sr-icon11.png',
     hoverImage: '/images/icons/sr-icon11-hover.png',
   },
+  {
+    id: 12,
+    title: 'SAP Solutions',
+    description:
+      'Implement, upgrade, and support SAP across all modules to keep your core business processes connected and efficient.',
+    image: '/images/icons/sr-icon7.png',
+    hoverImage: '/images/icons/sr-icon7-hover.png',
+  },
+  {
+    id: 13,
+    title: 'Oracle Fusion & EBS',
+    description:
+      'Implement, migrate, and support Oracle Fusion Cloud and E-Business Suite applications tailored to your business processes.',
+    image: '/images/icons/sr-icon5.png',
+    hoverImage: '/images/icons/sr-icon5-hover.png',
+  },
+  {
+    id: 14,
+    title: 'Staff Augmentation',
+    description:
+      'Scale your team quickly with experienced engineers who integrate with your processes and can be deployed on demand.',
+    image: '/images/icons/sr-icon2.png',
+    hoverImage: '/images/icons/sr-icon2-hover.png',
+  },
 ]
 
 export const servicesPageWhatWeDo: TwoColumnLayoutProps = {
@@ -137,4 +161,7 @@ export const servicesMarquee = [
   'Data Migration and Management',
   'AI/ML',
   'Cloud Services',
+  'SAP Solutions',
+  'Oracle Fusion & EBS',
+  'Staff Augmentation',
 ]

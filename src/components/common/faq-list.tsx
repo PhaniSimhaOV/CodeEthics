@@ -9,7 +9,11 @@ import { faqList } from '@/constants/faq-page'
 
 const FaqList = () => {
   return (
-    <Accordion type="single" collapsible className="w-full" defaultValue="item-1">
+    <Accordion
+      type="multiple"
+      className="w-full"
+      defaultValue={faqList.map((faq) => `item-${faq.id}`)}
+    >
       {faqList.map((faq) => (
         <AccordionItem key={faq.id} value={`item-${faq.id}`}>
           <AccordionTrigger className="cursor-pointer text-lg font-bold">

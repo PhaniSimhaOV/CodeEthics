@@ -8,6 +8,8 @@ export const appRoute = Object.freeze({
   contact: '/contact',
 })
 
+export const bookCallUrl = 'https://calendly.com/codeethics/30min'
+
 export const routeMap = Object.freeze({
   '/': 'Home',
   '/about': 'About Us',

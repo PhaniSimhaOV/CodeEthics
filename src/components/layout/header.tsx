@@ -9,6 +9,7 @@ import { Sheet, SheetContent, SheetTitle, SheetTrigger } from '@/components/ui/s
 import { Separator } from '@radix-ui/react-separator'
 import { appRoute, navigation } from '@/constants/routes'
 import { useEffect, useState } from 'react'
+import BookCallButton from '@/components/common/book-call-button'
 
 export function Header() {
   const pathname = usePathname()
@@ -102,6 +103,8 @@ export function Header() {
             </div>
           </div>
 
+          <BookCallButton className="hidden xl:inline-flex" />
+
           {/* Hamburger Menu */}
           <div className="md:hidden">
             <Sheet key={'mobile-menu'}>
@@ -130,6 +133,7 @@ export function Header() {
                       <Separator className="w-full mt-1 bg-primary h-[0.5px]" />
                     </div>
                   ))}
+                  <BookCallButton className="mt-4 w-full" />
                 </div>
               </SheetContent>
             </Sheet>

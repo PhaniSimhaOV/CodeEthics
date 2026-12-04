@@ -7,7 +7,10 @@ import { usePathname } from 'next/navigation'
 
 const BreadcrumbSection = () => {
   const pathname = usePathname()
-  const routeName = routeMap[pathname as keyof typeof routeMap]
+  // Nested routes (e.g. /blog/[slug]) show their top-level section
+  const sectionPath = `/${pathname.split('/')[1]}` as keyof typeof routeMap
+  const routeName = routeMap[sectionPath]
+  const isNested = pathname !== sectionPath
 
   return (
     <div>
@@ -31,9 +34,17 @@ const BreadcrumbSection = () => {
                       <li>
                         <span className="mx-2">/</span>
                       </li>
-                      <li className="text-primary font-medium" aria-current="page">
-                        {routeName}
-                      </li>
+                      {isNested ? (
+                        <li className="text-primary font-medium">
+                          <Link href={sectionPath} className="hover:text-primary/80">
+                            {routeName}
+                          </Link>
+                        </li>
+                      ) : (
+                        <li className="text-primary font-medium" aria-current="page">
+                          {routeName}
+                        </li>
+                      )}
                     </ul>
                   </nav>
                 </div>

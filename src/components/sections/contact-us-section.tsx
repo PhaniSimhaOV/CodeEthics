@@ -3,6 +3,7 @@
 import React from 'react'
 import ContactForm from '@/components/forms/contact'
 import {
+  CalendarDays,
   Clock8,
   Instagram,
   Linkedin,
@@ -12,6 +13,7 @@ import {
 } from 'lucide-react'
 import { Separator } from '../ui/separator'
 import { motion } from 'motion/react'
+import BookCallButton from '@/components/common/book-call-button'
 
 const ContactUsSection = () => {
   return (
@@ -40,6 +42,14 @@ const ContactUsSection = () => {
             >
               <div className="bg-card p-6 lg:-mt-60 relative z-10 w-full">
                 <div className="flex flex-col gap-8">
+                  <div className="flex items-start gap-4">
+                    <CalendarDays className="w-8 h-8" />
+                    <div>
+                      <p className="text-muted-foreground">Schedule a 30-minute meeting</p>
+                      <BookCallButton className="mt-2" />
+                    </div>
+                  </div>
+                  <Separator />
                   <div className="flex items-start gap-4">
                     <PhoneCall className="w-8 h-8" />
                     <div>

@@ -15,7 +15,7 @@ export const faqList = [
   },
   {
     id: 3,
-    question: 'what sets Code Ethics apart from other it services and consulting companies',
+    question: 'What sets Code Ethics apart from other IT services and consulting companies?',
     answer:
       'Our commitment to high-quality service, client-centric approach, and technical expertise distinguish us from others. We prioritize our clients’ business goals and provide flexible, efficient, and impactful solutions.',
   },
@@ -23,7 +23,7 @@ export const faqList = [
     id: 4,
     question: 'When was Code Ethics founded?',
     answer:
-      ' Code Ethics was founded in 2022 with a mission to deliver exceptional IT and consulting services.',
+      'Code Ethics was founded in 2023 with a mission to deliver exceptional IT and consulting services.',
   },
   {
     id: 5,

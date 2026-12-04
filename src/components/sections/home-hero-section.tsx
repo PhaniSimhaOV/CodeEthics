@@ -9,6 +9,7 @@ import Link from 'next/link'
 import { appRoute } from '@/constants/routes'
 import Floating, { FloatingElement } from '@/components/ui/parallax-floating'
 import { motion } from 'motion/react'
+import BookCallButton from '@/components/common/book-call-button'
 
 const HomeHeroSection = () => {
   return (
@@ -87,6 +88,7 @@ const HomeHeroSection = () => {
                   <ArrowUpRight className="ml-2 h-4 w-4" />
                 </Link>
               </Button>
+              <BookCallButton size="lg" />
             </motion.div>
           </div>
         </div>

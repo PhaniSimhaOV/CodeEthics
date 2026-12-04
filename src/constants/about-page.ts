@@ -11,7 +11,7 @@ export const aboutUsCodeEthics: TwoColumnLayoutProps = {
     },
     {
       id: '2',
-      text: 'Started in the year 2022 with an aim to provide High Quality services in Information Technology & Consulting Domains.',
+      text: 'Started in the year 2023 with an aim to provide High Quality services in Information Technology & Consulting Domains.',
     },
   ],
   buttonText: 'More',
