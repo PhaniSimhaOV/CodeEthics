@@ -29,9 +29,9 @@ const ClientLogoSection = ({ logos }: { logos: Client[] }) => {
                         <Image
                           src={typeof logo.logo === 'object' ? (logo.logo.url as string) : ''}
                           alt={logo.name}
-                          height={100}
-                          width={100}
-                          className="h-23 w-23 object-cover block"
+                          height={64}
+                          width={160}
+                          className="h-16 w-40 object-contain block"
                         />
                       </Link>
                     </div>
