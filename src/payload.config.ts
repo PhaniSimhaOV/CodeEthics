@@ -16,14 +16,24 @@ import { Blogs } from './collections/Blogs'
 
 // Use S3 for media in production (Amplify Lambda has no persistent disk).
 // Local dev with no S3 creds falls back to Payload's default local-disk storage.
-const s3Plugin: Plugin | null = process.env.S3_BUCKET
+const s3Bucket = process.env.S3_BUCKET
+const s3Region = process.env.S3_REGION || 'ap-south-1'
+
+const s3Plugin: Plugin | null = s3Bucket
   ? s3Storage({
       collections: {
-        media: true,
+        media: {
+          // The bucket is public-read, so point `url` straight at S3 instead of
+          // proxying every image through /api/media/file on the Amplify Lambda.
+          // Must match the S3 remotePattern in next.config.mjs.
+          disablePayloadAccessControl: true,
+          generateFileURL: ({ filename, prefix }) =>
+            `https://${s3Bucket}.s3.${s3Region}.amazonaws.com/${path.posix.join(prefix || '', encodeURIComponent(filename))}`,
+        },
       },
-      bucket: process.env.S3_BUCKET,
+      bucket: s3Bucket,
       config: {
-        region: process.env.S3_REGION,
+        region: s3Region,
         credentials: {
           accessKeyId: process.env.S3_ACCESS_KEY_ID || '',
           secretAccessKey: process.env.S3_SECRET_ACCESS_KEY || '',
